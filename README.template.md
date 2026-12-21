@@ -1,4 +1,4 @@
-# Project Name 🚀
+# Project Name
 
 <!-- TEMPLATE: This README.template.md is a starter template. Copy parts into your real README.md and replace placeholders. -->
 
@@ -28,7 +28,7 @@
 
 </details>
 
-## :beginner: About
+## About
 
 Add a detailed introduction about the project here, everything you want the reader to know.
 
@@ -42,7 +42,7 @@ Add a detailed introduction about the project here, everything you want the read
 ---
 
 <details>
-  <summary><strong>✅ Pre-publish checklist (remove in final README)</strong></summary>
+  <summary><strong>Pre-publish checklist (remove in final README)</strong></summary>
 
 - [ ] Title updated and logo added
 - [ ] Badges added (CI, tests, coverage, license)
@@ -56,7 +56,7 @@ Add a detailed introduction about the project here, everything you want the read
 
 ---
 
-## 📚 Template Usage
+## Template Usage
 
 - [Project Overview](./template-docs/01-project-overview.md)
 - [Getting Started Guide](./template-docs/02-getting-started.md)
@@ -64,7 +64,7 @@ Add a detailed introduction about the project here, everything you want the read
 - [Development Workflow](./template-docs/04-development-workflow.md)
 - [Testing Guide](./template-docs/05-testing-guide.md)
 
-## 🧩 Boilerplate Architecture
+## Boilerplate Architecture
 
 - **Project Structure**: Tactical DDD with bounded contexts, hexagonal architecture (domain/application/adapter layers)
 - **GitHub Integration**: Issue templates, labels, and workflows
